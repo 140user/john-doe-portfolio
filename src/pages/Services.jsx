@@ -5,8 +5,7 @@ function Services() {
 
       <div className="row">
         <div className="col-md-4 mb-4">
-          <div className="card h-100 text-center">
-            <div className="card-body">
+          <div className="card h-100 text-center card-hover">            <div className="card-body">
               <i className="bi bi-display fs-1"></i>
               <h2 className="card-title h5 mt-3">Développement web</h2>
               <p className="card-text">
@@ -17,8 +16,7 @@ function Services() {
         </div>
 
         <div className="col-md-4 mb-4">
-          <div className="card h-100 text-center">
-            <div className="card-body">
+          <div className="card h-100 text-center card-hover">            <div className="card-body">
               <i className="bi bi-phone fs-1"></i>
               <h2 className="card-title h5 mt-3">Responsive design</h2>
               <p className="card-text">
@@ -29,8 +27,7 @@ function Services() {
         </div>
 
         <div className="col-md-4 mb-4">
-          <div className="card h-100 text-center">
-            <div className="card-body">
+          <div className="card h-100 text-center card-hover">            <div className="card-body">
               <i className="bi bi-search fs-1"></i>
               <h2 className="card-title h5 mt-3">Référencement (SEO)</h2>
               <p className="card-text">
