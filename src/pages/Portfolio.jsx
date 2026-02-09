@@ -1,4 +1,8 @@
+import { useEffect } from "react";
 function Portfolio() {
+  useEffect(() => {
+  document.title = "Réalisations - John Doe";
+}, []);
   return (
     <main className="container my-5">
       <h1 className="mb-4 text-center">Réalisations</h1>

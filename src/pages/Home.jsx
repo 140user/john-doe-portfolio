@@ -1,5 +1,9 @@
 import GithubModal from "../components/GitHubModal.jsx";
+import { useEffect } from "react";
 function Home() {
+  useEffect(() => {
+  document.title = "Accueil - John Doe";
+}, []);
   return (
     <main>
       {/* HERO */}

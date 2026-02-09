@@ -1,4 +1,8 @@
+import { useEffect } from "react";
 function Services() {
+  useEffect(() => {
+  document.title = "Services - John Doe";
+}, []);
   return (
     <main className="container my-5">
       <h1 className="mb-4 text-center">Services</h1>
