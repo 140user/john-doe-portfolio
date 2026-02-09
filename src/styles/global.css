@@ -49,3 +49,11 @@ strong {
 .social-link:hover {
   color: #ffffff;
 }
+/* Boutons - assombrir au survol */
+.btn {
+  transition: filter 0.2s ease;
+}
+
+.btn:hover {
+  filter: brightness(90%);
+}
