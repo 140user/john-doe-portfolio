@@ -32,7 +32,10 @@ function Header() {
                 </NavLink>
               </li>
               <li className="nav-item">
-                <NavLink className="nav-link" to="/services">
+                <NavLink
+  to="/services"
+  className={({ isActive }) => `nav-link nav-custom ${isActive ? "active" : ""}`}
+>
                   SERVICES
                 </NavLink>
               </li>

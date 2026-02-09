@@ -16,3 +16,17 @@ h6,
 strong {
   font-weight: 600;
 }
+/* Header - liens */
+.nav-custom {
+  text-decoration: none;
+  transition: text-decoration 0.2s ease, font-weight 0.2s ease;
+}
+
+.nav-custom:hover {
+  text-decoration: underline;
+}
+
+.nav-custom.active {
+  font-weight: 600;
+  text-decoration: underline;
+}

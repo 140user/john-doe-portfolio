@@ -1,3 +1,4 @@
+import GithubModal from "../components/GitHubModal.jsx";
 function Home() {
   return (
     <main>
@@ -14,9 +15,13 @@ function Home() {
         <div className="text-white">
           <h1>John Doe</h1>
           <h2 className="mb-4">Développeur Web</h2>
-          <button className="btn btn-primary">
-            En savoir plus
-          </button>
+          <button
+             className="btn btn-primary"
+                data-bs-toggle="modal"
+              data-bs-target="#githubModal"
+>
+  En savoir plus
+</button>
         </div>
       </section>
 
@@ -66,6 +71,7 @@ function Home() {
           </div>
         </div>
       </section>
+      <GithubModal />
     </main>
   );
 }
