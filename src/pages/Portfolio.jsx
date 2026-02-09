@@ -21,8 +21,8 @@ function Portfolio() {
                 <p className="card-text">
                   Description courte du projet réalisé.
                 </p>
-                <a href="#" className="btn btn-primary btn-portfolio">
-                 Voir le projet
+                <a href="/portfolio" className="btn btn-primary btn-portfolio">
+                  Voir le projet
                 </a>
               </div>
             </div>
