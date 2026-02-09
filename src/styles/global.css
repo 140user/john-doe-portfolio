@@ -30,3 +30,22 @@ strong {
   font-weight: 600;
   text-decoration: underline;
 }
+/* Footer - liens */
+.footer-link {
+  text-decoration: none;
+  transition: font-weight 0.2s ease;
+}
+
+.footer-link:hover {
+  font-weight: 600;
+}
+
+/* Footer - icônes réseaux */
+.social-link {
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+.social-link:hover {
+  color: #ffffff;
+}
